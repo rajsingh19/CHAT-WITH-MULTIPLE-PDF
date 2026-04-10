@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Environment variables (IMPORTANT for security)
+.env
+
+# FAISS index (generated data, can be recreated)
+faiss_index/
+
+# OS / editor files (optional but recommended)
+.DS_Store
+.vscode/
